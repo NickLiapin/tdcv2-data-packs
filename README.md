@@ -59,7 +59,7 @@ English, no country  =  common + en
 
 A single `en-us` bundle would make the second and third impossible.
 
-**294 bundles: `common`, 95 languages, 198 countries.** See
+**295 bundles: `common`, `europe`, 95 languages, 198 countries.** See
 [`index.json`](./index.json) for the current list. It is generated from the packs
 themselves — never hand-edited — and every `bytes` and `sha256` in it is computed
 from the zip beside it.

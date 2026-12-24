@@ -7,8 +7,8 @@
       "name": "Common (locale-agnostic)",
       "description": "Generators bound to neither a language nor a country: uuid, hashes, ISBN/ISSN, GTIN/UPC/EAN, card PANs, MRZ, IPv4/IPv6/MAC, semver, and more.",
       "file": "bundles/common.zip",
-      "bytes": 47781,
-      "sha256": "6bc413c811f4329370535ff2d4525d9a2980382d79557e21b2aeab828758a916",
+      "bytes": 48088,
+      "sha256": "8e67cdd64e7d63bba676e9d34ee16f49e09419fd2890bc567dd14ddaaacb56a1",
       "contents": [
         "packs/common"
       ]
@@ -1349,8 +1349,8 @@
       "name": "Azerbaijan (country)",
       "description": "Data specific to Azerbaijan: docs, education, finance, geo, government, holiday, phone, phoneLandline, phoneMobilePrefix, phoneNational, sport, tax, vehicle.",
       "file": "bundles/azerbaijan.zip",
-      "bytes": 37322,
-      "sha256": "14fc27261aa620128f9d87fad27446646a90172e97e45a5f376124acfe1f8e97",
+      "bytes": 37262,
+      "sha256": "714495960b986fb095944455cd89683bce7e24c990851d6417e99a712aac96f8",
       "country": "azerbaijan",
       "regions": [
         "europe",
@@ -1445,8 +1445,8 @@
       "name": "Belarus (country)",
       "description": "Data specific to Belarus: docs, education, finance, geo, holiday, phone, sport, vehicle.",
       "file": "bundles/belarus.zip",
-      "bytes": 5204,
-      "sha256": "d0c18935ba77f287c7948f827edf32d65ad5ef0e6d54366279673b3b2dfd7a4a",
+      "bytes": 5480,
+      "sha256": "e1d3c57a7b518d229faebdf21af6c33aafad5751454504a0ba6e27c5a71b718e",
       "country": "belarus",
       "regions": [
         "europe"
@@ -1730,8 +1730,8 @@
       "name": "Canada (country)",
       "description": "Data specific to Canada: docs, education, finance, geo, holiday, phone, phoneAreaCode, sport, tax, vehicle.",
       "file": "bundles/canada.zip",
-      "bytes": 11798,
-      "sha256": "09e0e006c567d56b5535c548dc878bdf245bd823ab9bd11d9e9a0860bb6ea16f",
+      "bytes": 12324,
+      "sha256": "5c4a972a083584a0c9c6fa194b19fd29576553e7c2ca8a30c12e9321d10192dc",
       "country": "canada",
       "regions": [
         "north"
@@ -1997,8 +1997,8 @@
       "name": "Denmark (country)",
       "description": "Data specific to Denmark: docs, education, finance, geo, holiday, phone, sport, tax, vehicle.",
       "file": "bundles/denmark.zip",
-      "bytes": 5953,
-      "sha256": "bbcf1bfcbc1bfbe7b920c53247a7ea35155a63978fa9a99dfe8c9b4cfd4bf3c4",
+      "bytes": 6100,
+      "sha256": "7011fbc06e472a867238c54c547d1c7f0b696747a3744e61c5edf2625532b070",
       "country": "denmark",
       "regions": [
         "europe"
@@ -2149,8 +2149,8 @@
       "name": "El Salvador (country)",
       "description": "Data specific to El Salvador: docs, education, finance, geo, holiday, phone, sport, tax, vehicle.",
       "file": "bundles/el_salvador.zip",
-      "bytes": 13971,
-      "sha256": "cf20862426f8433b2626291625e9784a5d53f44a8135add22f6b1c8279da8cf7",
+      "bytes": 14377,
+      "sha256": "f6c059481055d2ea17a59543efc2fa04ea245fe26bef8e90aae1893a07596e7c",
       "country": "el_salvador",
       "regions": [
         "north"
@@ -2259,6 +2259,17 @@
       ]
     },
     {
+      "id": "europe",
+      "name": "Europe (EU VAT number)",
+      "description": "One generator, europe.tax.vat: an EU VAT number, always in its German form. Each member state has its own in the pack of that country.",
+      "file": "bundles/europe.zip",
+      "bytes": 776,
+      "sha256": "79594fc95a44ef5c26eb1b23cc2cc0a8be10641878abe2c4df07cdc8e91c9d17",
+      "contents": [
+        "packs/countries/europe"
+      ]
+    },
+    {
       "id": "fiji",
       "name": "Fiji (country)",
       "description": "Data specific to Fiji: education, finance, geo, holiday, phone, sport, vehicle.",
@@ -2301,8 +2312,8 @@
       "name": "France (country)",
       "description": "Data specific to France: docs, education, finance, geo, holiday, phone, sport, tax, vehicle.",
       "file": "bundles/france.zip",
-      "bytes": 14469,
-      "sha256": "7c26e05a8f9e05d49c5a72b8c59bcccf97ce9a0a08aea1d7e6781b10a326f2f4",
+      "bytes": 14588,
+      "sha256": "c22ab0dbd85c63c187f9a18fecbfcb729f332e43ff07a6757c14a9a1a229bb90",
       "country": "france",
       "regions": [
         "europe"
@@ -2378,8 +2389,8 @@
       "name": "Germany (country)",
       "description": "Data specific to Germany: docs, education, finance, geo, holiday, phone, sport, tax, vehicle.",
       "file": "bundles/germany.zip",
-      "bytes": 9537,
-      "sha256": "b6928c713608b811e4002a77290d35021a379474073144b1869b11477b98392c",
+      "bytes": 9873,
+      "sha256": "a305492a9f673e3c4d6edb6fb9f2bdfb24440007060db4a0a12b1c0f476c9b17",
       "country": "germany",
       "regions": [
         "europe"
@@ -2397,8 +2408,8 @@
       "name": "Ghana (country)",
       "description": "Data specific to Ghana: docs, education, finance, geo, holiday, language, phone, phoneNational, phonePrefix, sport, tax, vehicle.",
       "file": "bundles/ghana.zip",
-      "bytes": 35275,
-      "sha256": "8b7ed0622122e7d91144d6dec6f95efaa5401ff2b27b6c57a1c67d453d0150c8",
+      "bytes": 35912,
+      "sha256": "4a86aeaa9b618f972bcf051aafec15fc1e003218ccd0752e21c0a2cfab438144",
       "country": "ghana",
       "regions": [
         "africa"
@@ -2454,8 +2465,8 @@
       "name": "Guatemala (country)",
       "description": "Data specific to Guatemala: docs, education, finance, geo, holiday, phone, sport, tax, vehicle.",
       "file": "bundles/guatemala.zip",
-      "bytes": 9861,
-      "sha256": "488ca217d9865ec939e6d30af1bf04365ed5bf23027538fa73ff0de740bba57e",
+      "bytes": 11652,
+      "sha256": "5f001e05dfeacc0a5a07ac7bee9a1c31077e2b1f3a11105cf31dffa7884b6858",
       "country": "guatemala",
       "regions": [
         "north"
@@ -2682,8 +2693,8 @@
       "name": "Ireland (country)",
       "description": "Data specific to Ireland: docs, education, finance, geo, holiday, phone, sport, tax, vehicle.",
       "file": "bundles/ireland.zip",
-      "bytes": 11108,
-      "sha256": "4bdebc86598ee6e94d38d6f3fa925ba6e43fd093d5ee56231c1e87369b91fe9b",
+      "bytes": 11408,
+      "sha256": "fa2d88fae3510b18313e7ca92007cabbcc91574488d109a199b8172c0e1f894e",
       "country": "ireland",
       "regions": [
         "europe"
@@ -2872,8 +2883,8 @@
       "name": "Kuwait (country)",
       "description": "Data specific to Kuwait: docs, education, finance, geo, holiday, phone, sport, vehicle.",
       "file": "bundles/kuwait.zip",
-      "bytes": 3937,
-      "sha256": "7a9a0ffc25f316a48a2bfdb6269e3a954814041ac6ef57d19e802ca492c5ea7d",
+      "bytes": 4465,
+      "sha256": "1a319ecb8b7025ab406a2f1dbdfb10cf66ec10c9972661f0805274ce075d4da8",
       "country": "kuwait",
       "regions": [
         "asia"
@@ -3252,8 +3263,8 @@
       "name": "Mauritius (country)",
       "description": "Data specific to Mauritius: docs, education, finance, geo, holiday, phone, sport, vehicle.",
       "file": "bundles/mauritius.zip",
-      "bytes": 5589,
-      "sha256": "4d25a5de4fee575fee1fa735fdc24e30d48a37cc5b98b048cecca2b5f8fd5c03",
+      "bytes": 6090,
+      "sha256": "6564db1157299d2fe4d594769f035f86f6d873e0db9674462ceb6abb42bce051",
       "country": "mauritius",
       "regions": [
         "africa"
@@ -3366,8 +3377,8 @@
       "name": "Montenegro (country)",
       "description": "Data specific to Montenegro: docs, education, finance, geo, holiday, phone, sport, vehicle.",
       "file": "bundles/montenegro.zip",
-      "bytes": 5818,
-      "sha256": "372a09be63422e43adb18334213ad81e25a860f2307bf7a5b63a0396b7b8f89a",
+      "bytes": 6342,
+      "sha256": "8ca4cf61a37b2457deb0a75b4268bd0f2a58b20e59b00d178a4d5a8dc2471e84",
       "country": "montenegro",
       "regions": [
         "europe"
@@ -3404,8 +3415,8 @@
       "name": "Mozambique (country)",
       "description": "Data specific to Mozambique: docs, education, finance, geo, holiday, phone, sport, vehicle.",
       "file": "bundles/mozambique.zip",
-      "bytes": 4580,
-      "sha256": "e1fe38312c3960cc35c8d94b52c950896dcefc47bc003704c5d63a288db31dbb",
+      "bytes": 4857,
+      "sha256": "bbff5fae8f6014075a58a26988cc86ff6023efbf9a96b4e1ce4cf461b540e50a",
       "country": "mozambique",
       "regions": [
         "africa"
@@ -3499,8 +3510,8 @@
       "name": "Netherlands (country)",
       "description": "Data specific to Netherlands: docs, education, finance, geo, holiday, phone, sport, tax, vehicle.",
       "file": "bundles/netherlands.zip",
-      "bytes": 6687,
-      "sha256": "8fa02933778d6761ce6cee25ace04163a0fdeef37652667b7e01edc16b5173ac",
+      "bytes": 6871,
+      "sha256": "91f553515b6114eb5f99163939ea2e5c3140e03ff07c4e3363be169d8021da70",
       "country": "netherlands",
       "regions": [
         "europe"
@@ -3518,8 +3529,8 @@
       "name": "New Zealand (country)",
       "description": "Data specific to New Zealand: docs, education, finance, geo, holiday, phone, sport, tax, vehicle.",
       "file": "bundles/new_zealand.zip",
-      "bytes": 12234,
-      "sha256": "79d1126b262ff4bf7c9d9b740757c23ddd6895880bb30421a0e6b8f432ff4923",
+      "bytes": 13557,
+      "sha256": "2159645ed8185d108379afe38f19b6848e9775644f83bd615867168c3c28823c",
       "country": "new_zealand",
       "regions": [
         "oceania"
@@ -3841,8 +3852,8 @@
       "name": "Portugal (country)",
       "description": "Data specific to Portugal: docs, education, finance, geo, holiday, phone, sport, tax, vehicle.",
       "file": "bundles/portugal.zip",
-      "bytes": 6814,
-      "sha256": "88dfefc997268ad85e6a1775cd5df2632c30fc81e587927ed9daeb515516b643",
+      "bytes": 7511,
+      "sha256": "c585c3aff3120981423d70a7a92b3c52da340b7ec8fbc6ac73dae2980865c4b7",
       "country": "portugal",
       "regions": [
         "europe"
@@ -3860,8 +3871,8 @@
       "name": "Puerto Rico (country)",
       "description": "Data specific to Puerto Rico: docs, education, finance, geo, holiday, phone, sport, tax, vehicle.",
       "file": "bundles/puerto_rico.zip",
-      "bytes": 10368,
-      "sha256": "d03fa5d1a53ee6591f2d41a6e4c22db1508ec68e76d840ec528bbce07c4aae4a",
+      "bytes": 10808,
+      "sha256": "e77952e9809cba1e4bd4b7ab74d5a96055acc796ae0a0cca6896745ac10eed30",
       "country": "puerto_rico",
       "regions": [
         "north"
@@ -4165,8 +4176,8 @@
       "name": "Singapore (country)",
       "description": "Data specific to Singapore: docs, education, finance, geo, holiday, phone, phoneLandline, sport, tax, vehicle.",
       "file": "bundles/singapore.zip",
-      "bytes": 22637,
-      "sha256": "040fe40d5e8eb9faa3849f60159901f530534cdb3d95384978e47e348d5cd7b1",
+      "bytes": 23169,
+      "sha256": "5e69d27e9758ce373a17a8f0cda351319c801347372bfc3ab4980b40264749f5",
       "country": "singapore",
       "regions": [
         "asia"
@@ -4260,8 +4271,8 @@
       "name": "South Africa (country)",
       "description": "Data specific to South Africa: docs, education, finance, geo, holiday, phone, sport, tax, vehicle.",
       "file": "bundles/south_africa.zip",
-      "bytes": 7977,
-      "sha256": "6b18afa5dbae0687c25bdfbe6938fc484c919297eb6935c759419566e7da0d2e",
+      "bytes": 8402,
+      "sha256": "8179eeed18258f8ee6a5002c5c686b3c1deb4b4a2232365ed03bc8f81c3d4c9b",
       "country": "south_africa",
       "regions": [
         "africa"
@@ -4718,8 +4729,8 @@
       "name": "United Kingdom (country)",
       "description": "Data specific to United Kingdom: docs, education, finance, geo, holiday, phone, sport, tax, vehicle.",
       "file": "bundles/united_kingdom.zip",
-      "bytes": 12872,
-      "sha256": "2da34d0b83181cc5cfe416ac10a95419dc38d6e6a31a7db2f8e74f5101b858d5",
+      "bytes": 13134,
+      "sha256": "c81c87ae3d336592e379e2edc0b48f8491622e3aa3dbee8080748f7a7907ef2a",
       "country": "united_kingdom",
       "regions": [
         "europe"
@@ -4852,7 +4863,7 @@
       "description": "Data specific to Vietnam: docs, education, finance, geo, holiday, phone, sport, tax, vehicle.",
       "file": "bundles/vietnam.zip",
       "bytes": 20725,
-      "sha256": "ea5cd8c6f84fc1980566cd58180f264c6ea8b0be91d4f43c3708e1fe9b0550f6",
+      "sha256": "7f800d3532fa9894f458f6f010ee7c80b864d2f206770c7b2b41e2e1a914da91",
       "country": "vietnam",
       "regions": [
         "asia"
