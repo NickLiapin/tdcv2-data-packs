@@ -66,8 +66,8 @@
       "name": "Bulgarian (language)",
       "description": "Content bound to the Bulgarian language rather than to any one country: DATE_LOCALE, address, airline, animal, book, clothing, color, commerce, company, date, education, event, and 25 more.",
       "file": "bundles/bg.zip",
-      "bytes": 197936,
-      "sha256": "7f032d3125b822116d3c4c0bb78a5d037cd175dfddb92583bf47cbc2806114d6",
+      "bytes": 224738,
+      "sha256": "d549517b78f0374b6e17d6eadc8a8ad4c0b12ef3373462dcfa8454295ebc2bf2",
       "locale": "bg",
       "contents": [
         "packs/bg"
@@ -150,8 +150,8 @@
       "name": "Czech (language)",
       "description": "Content bound to the Czech language rather than to any one country: DATE_LOCALE, address, airline, animal, book, clothing, color, commerce, company, date, education, event, and 24 more.",
       "file": "bundles/cs.zip",
-      "bytes": 152705,
-      "sha256": "1066c8490d519f1c292e444f0cb0c846b17022ae9444dbd6faadd1bd22bd1ca0",
+      "bytes": 164657,
+      "sha256": "ac0d2903b49e2a85828d5e7846003a0ed93af6507771fef6c5ab0ab8539c5de9",
       "locale": "cs",
       "contents": [
         "packs/cs"
@@ -390,8 +390,8 @@
       "name": "Hebrew (language)",
       "description": "Content bound to the Hebrew language rather than to any one country: DATE_LOCALE, address, airline, animal, book, clothing, color, commerce, company, date, education, event, and 24 more.",
       "file": "bundles/he.zip",
-      "bytes": 161600,
-      "sha256": "5735ffd3d3fe94dd17b5509bdcd0faed8472518f6dfe693e22f34fe33614cc46",
+      "bytes": 162847,
+      "sha256": "e2db00230174cf61073b920e672a38650c013931b1c82948f00823618ecd7d4f",
       "locale": "he",
       "contents": [
         "packs/he"
@@ -486,8 +486,8 @@
       "name": "Japanese (language)",
       "description": "Content bound to the Japanese language rather than to any one country: address, airline, animal, book, clothing, color, commerce, company, date, education, event, finance, and 23 more.",
       "file": "bundles/ja.zip",
-      "bytes": 146939,
-      "sha256": "c00866e820fefcfc1c1890081a0a9b350b753a7ba6363d1d0b04c1b13c16df3a",
+      "bytes": 147073,
+      "sha256": "bde471d0c7b26a2323e68dd81e6a340ec6d63753b1b186be291abb6001e3d170",
       "locale": "ja",
       "contents": [
         "packs/ja"
@@ -834,8 +834,8 @@
       "name": "Romanian (language)",
       "description": "Content bound to the Romanian language rather than to any one country: DATE_LOCALE, address, airline, animal, book, clothing, color, commerce, company, date, education, event, and 25 more.",
       "file": "bundles/ro.zip",
-      "bytes": 187246,
-      "sha256": "f70c14dad0654ae12f8e12742686795f2d9aa1abbfb5c7474d2d2c06fa0bc2fc",
+      "bytes": 187689,
+      "sha256": "3d690b1b93d72bbd7db6a86bb62327e260277e488b5ddaab28cab194d5cd4ef1",
       "locale": "ro",
       "contents": [
         "packs/ro"
