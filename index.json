@@ -102,8 +102,8 @@
       "name": "Tibetan (language)",
       "description": "Content bound to the Tibetan language rather than to any one country: DATE_LOCALE, address, airline, animal, book, clothing, color, commerce, company, date, education, event, and 25 more.",
       "file": "bundles/bo.zip",
-      "bytes": 124801,
-      "sha256": "f8f4c2f6ec8bad83934f9b28c49edfc162c6028de46557b40183890dfc389071",
+      "bytes": 124791,
+      "sha256": "a0e414f06735d24dd263a39ee628039184033fb84ebd1b69be9dfb67bf92bf08",
       "locale": "bo",
       "contents": [
         "packs/bo"
@@ -366,8 +366,8 @@
       "name": "Galician (language)",
       "description": "Content bound to the Galician language rather than to any one country: DATE_LOCALE, address, airline, animal, book, clothing, color, commerce, company, date, education, event, and 24 more.",
       "file": "bundles/gl.zip",
-      "bytes": 156608,
-      "sha256": "b6d4ffa2bf1490d31e9d9015d460105760aee4f1c1cf7ce56521c2cc805536e2",
+      "bytes": 156606,
+      "sha256": "5a7b842d9ec502ae0082945d3ae36b9fac80cf91b4b10618bcf68544a98e6aff",
       "locale": "gl",
       "contents": [
         "packs/gl"
